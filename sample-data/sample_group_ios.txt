@@ -1,0 +1,10 @@
+[14/03/2026, 10:30:12 AM] Kasun Perera: Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+[14/03/2026, 10:31:05 AM] Kasun Perera: Welcome everyone to the Final Year Capstone group! 🎉
+[14/03/2026, 10:32:44 AM] Nimali Fernando: Thanks Kasun! Super excited to build ChatScope AI together.
+[14/03/2026, 10:35:19 AM] Dr. Rohan Jayawardena: Please share your Phase 1 milestone plan by Friday evening.
+Also remember to document the PostgreSQL schema and test fixtures.
+[14/03/2026, 10:38:02 AM] Kasun Perera: Understood Dr. Rohan! We will have the repo and tests ready.
+[14/03/2026, 10:40:10 AM] Kasun Perera added Dilshan Silva
+[14/03/2026, 10:41:55 AM] Dilshan Silva: Hi team! Happy to join. Which branch should I pull from?
+[14/03/2026, 10:43:20 AM] Nimali Fernando: image omitted
+[14/03/2026, 10:43:48 AM] Nimali Fernando: Pull from `main` — I uploaded the UI color tokens screenshot above.
